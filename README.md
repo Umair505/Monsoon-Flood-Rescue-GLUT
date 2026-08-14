@@ -186,9 +186,6 @@ Run it from the UCRT64 terminal so that any error remains visible:
 - [ ] Confirm that `README.md` displays correctly on GitHub.
 - [ ] Submit the public GitHub repository link before the deadline.
 
-## Academic note
-
-Each member should understand the rendering functions, callbacks, transformation code, rescue logic, and build steps and be ready to explain them during a demonstration or viva.
 
 ## License
 
