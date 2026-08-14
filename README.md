@@ -16,7 +16,11 @@ An interactive, Bangladesh-inspired rescue simulation built with **C++**, **lega
 
 ![Gameplay Preview](docs/demoVdo.gif)
 
-*Prefer a higher-quality version? [Watch the full gameplay demonstration video](docs/demoVdo.mp4) (`docs/demoVdo.mp4`).*
+> ⏳ The GIF above is a bit large, so it may take a few seconds to fully load — please wait a moment or click on it once it appears.
+
+🎬 You can also **[watch the full demo on YouTube](https://youtu.be/fn2_Uur6x3o)**.
+
+
 
 </div>
 
@@ -71,7 +75,7 @@ An interactive, Bangladesh-inspired rescue simulation built with **C++**, **lega
 | **Round duration** | 60 seconds |
 | **Rescue capacity** | Maximum 2 passengers per boat trip |
 | **Developer** | Mohammad Moinul Islam |
-| **Student ID** | 233016212 |
+| **Student ID** | 11101055 |
 | **Department** | Computer Science and Engineering, East Delta University |
 
 ## The idea
@@ -351,7 +355,7 @@ This is an individual Computer Graphics Lab project developed around a locally m
 ## Author
 
 **Mohammad Moinul Islam**  
-Student ID: **11101055**  
+Student ID: **233016212**  
 Department of Computer Science and Engineering  
 East Delta University
 
