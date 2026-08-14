@@ -16,9 +16,47 @@ An interactive, Bangladesh-inspired rescue simulation built with **C++**, **lega
 
 ![Gameplay Preview](docs/demoVdo.gif)
 
-*Prefer a higher-quality version? The full gameplay demonstration is also available as a video in `docs/demoVdo.mp4`.*
+*Prefer a higher-quality version? [Watch the full gameplay demonstration video](docs/demoVdo.mp4) (`docs/demoVdo.mp4`).*
 
 </div>
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/day_resucue_mode.png" alt="Day rescue mode" width="100%"/>
+      <br/>
+      <sub><b>Day rescue mode</b> — clear skies, storm clouds gathering over the flooded village</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/night_rescue_mode.png" alt="Night rescue mode" width="100%"/>
+      <br/>
+      <sub><b>Night rescue mode</b> — starlit sky and moonlight change the mood of the mission</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/Raining.png" alt="Heavy rain enabled" width="100%"/>
+      <br/>
+      <sub><b>Heavy rain enabled</b> — lightning, rising water, and intensified rainfall raise the difficulty</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/Survivor_picked.png" alt="Survivor picked up" width="100%"/>
+      <br/>
+      <sub><b>Survivor picked up</b> — the boat carries two rescued villagers back toward the shelter</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="docs/screenshots/survivor_delivered_to_shelter.png" alt="Villagers delivered to shelter" width="60%"/>
+      <br/>
+      <sub><b>Villagers delivered safely</b> — passengers unloaded at the raised flood shelter, score updated</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -33,7 +71,7 @@ An interactive, Bangladesh-inspired rescue simulation built with **C++**, **lega
 | **Round duration** | 60 seconds |
 | **Rescue capacity** | Maximum 2 passengers per boat trip |
 | **Developer** | Mohammad Moinul Islam |
-| **Student ID** | 11101055 |
+| **Student ID** | 233016212 |
 | **Department** | Computer Science and Engineering, East Delta University |
 
 ## The idea
@@ -227,8 +265,14 @@ Monsoon-Flood-Rescue-GLUT/
 ├── src/
 │   └── main.cpp              # Rendering, input, animation, and game logic
 ├── docs/
-│   ├── demoVdo.gif           # Auto-playing gameplay preview (used in this README)
-│   └── demoVdo.mp4           # Full-quality gameplay demonstration video
+│   ├── demoVdo.gif                           # Auto-playing gameplay preview (used in this README)
+│   ├── demoVdo.mp4                           # Full-quality gameplay demonstration video
+│   └── screenshots/
+│       ├── day_resucue_mode.png              # Day rescue mode
+│       ├── night_rescue_mode.png             # Night rescue mode
+│       ├── Raining.png                       # Heavy rain enabled
+│       ├── Survivor_picked.png               # Survivor picked up
+│       └── survivor_delivered_to_shelter.png # Villagers delivered to shelter
 ├── CMakeLists.txt            # Cross-platform CMake configuration
 ├── build-windows.sh          # Windows/MSYS2 build script
 ├── build-windows.bat         # Windows batch build script
