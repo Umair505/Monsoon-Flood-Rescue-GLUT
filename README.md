@@ -14,19 +14,9 @@ An interactive, Bangladesh-inspired rescue simulation built with **C++**, **lega
 
 ## Gameplay Preview
 
-<p align="center">
-  <a href="./docs/demoVdo.mp4">
-    <img src="./docs/demo.gif"
-         alt="2D Monsoon Flood Rescue Simulator Gameplay"
-         width="850">
-  </a>
-</p>
+![Gameplay Preview](docs/demoVdo.gif)
 
-<p align="center">
-  <strong>Click the animated preview to watch the complete gameplay demonstration</strong>
-</p>
-
-*The complete gameplay demonstration is available in `docs/demoVdo.mp4`.*
+*Prefer a higher-quality version? The full gameplay demonstration is also available as a video in `docs/demoVdo.mp4`.*
 
 </div>
 
@@ -237,7 +227,8 @@ Monsoon-Flood-Rescue-GLUT/
 ├── src/
 │   └── main.cpp              # Rendering, input, animation, and game logic
 ├── docs/
-│   └── demoVdo.mp4           # Gameplay demonstration
+│   ├── demoVdo.gif           # Auto-playing gameplay preview (used in this README)
+│   └── demoVdo.mp4           # Full-quality gameplay demonstration video
 ├── CMakeLists.txt            # Cross-platform CMake configuration
 ├── build-windows.sh          # Windows/MSYS2 build script
 ├── build-windows.bat         # Windows batch build script
