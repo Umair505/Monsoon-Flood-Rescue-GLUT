@@ -107,6 +107,14 @@ void setMessage(const std::string& message) {
     messageTimer = 3.0f;
 }
 
+void requestRedisplay() {
+    // A timer can fire once more while FreeGLUT is closing the window.
+    // Only request a redraw while a valid current window still exists.
+    if (glutGetWindow() != 0) {
+        glutPostRedisplay();
+    }
+}
+
 void resetGame() {
     survivors = {
         {205.0f, 286.0f, false, false, false},
@@ -695,23 +703,24 @@ void keyboard(unsigned char key, int, int) {
     if (key == 27) {
         if (gameState == GameState::MENU) {
             glutLeaveMainLoop();
+            return;
         } else {
             gameState = GameState::MENU;
             showHelp = false;
         }
-        glutPostRedisplay();
+        requestRedisplay();
         return;
     }
 
     if (gameState == GameState::MENU) {
         if (key == '\r' || key == '\n' || key == 's' || key == 'S') startGame();
-        glutPostRedisplay();
+        requestRedisplay();
         return;
     }
 
     if (gameState == GameState::WON || gameState == GameState::GAME_OVER) {
         if (key == 'r' || key == 'R') startGame();
-        glutPostRedisplay();
+        requestRedisplay();
         return;
     }
 
@@ -725,7 +734,7 @@ void keyboard(unsigned char key, int, int) {
         case '-': case '_': difficulty = std::max(0.5f, difficulty - 0.25f); setMessage("Flood speed decreased"); break;
         default: break;
     }
-    glutPostRedisplay();
+    requestRedisplay();
 }
 
 void specialKeys(int key, int, int) {
@@ -745,7 +754,7 @@ void specialKeys(int key, int, int) {
         boatTilt = 1.5f;
     }
     boatX = std::clamp(boatX, 72.0f, 1128.0f);
-    glutPostRedisplay();
+    requestRedisplay();
 }
 
 void mouse(int button, int state, int x, int y) {
@@ -761,10 +770,12 @@ void mouse(int button, int state, int x, int y) {
         else if (worldX >= 1037.0f && worldX <= 1115.0f) startGame();
         else if (worldX >= 1125.0f) showHelp = !showHelp;
     }
-    glutPostRedisplay();
+    requestRedisplay();
 }
 
 void update(int) {
+    if (glutGetWindow() == 0) return;
+
     constexpr float dt = 0.016f;
     wavePhase += dt * 2.6f;
     cloudOffset += dt * (raining ? 13.0f : 7.0f);
@@ -802,8 +813,10 @@ void update(int) {
         }
     }
 
-    glutPostRedisplay();
-    glutTimerFunc(16, update, 0);
+    requestRedisplay();
+    if (glutGetWindow() != 0) {
+        glutTimerFunc(16, update, 0);
+    }
 }
 
 void initializeOpenGL() {
