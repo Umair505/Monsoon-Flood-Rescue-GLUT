@@ -75,7 +75,7 @@ An interactive, Bangladesh-inspired rescue simulation built with **C++**, **lega
 | **Round duration** | 60 seconds |
 | **Rescue capacity** | Maximum 2 passengers per boat trip |
 | **Developer** | Mohammad Moinul Islam |
-| **Student ID** | 11101055 |
+| **Student ID** | 233016212 |
 | **Department** | Computer Science and Engineering, East Delta University |
 
 ## The idea
