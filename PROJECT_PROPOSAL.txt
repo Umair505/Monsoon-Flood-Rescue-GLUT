@@ -1,0 +1,12 @@
+Project title:
+2D Monsoon Flood Rescue & Evacuation Simulator
+
+Short idea for the group-formation Excel sheet:
+An interactive Bangladesh-inspired flood rescue simulation built with OpenGL/GLUT. The player controls an animated rescue boat, collects stranded villagers from flooded houses, and transports them to a shelter before rising water or the countdown ends. It includes keyboard and mouse interaction, object transformations, collision/proximity detection, rain and water animation, day/night mode, scoring, boat capacity, and win/lose states.
+
+Why it satisfies the assignment:
+- Uses GLUT for the window, rendering loop, timer, keyboard, special keys, and mouse callbacks.
+- Contains several animated objects: rain, waves, clouds, people, lightning, and boat movement.
+- Contains interaction: movement, rescue/unload action, pause, weather, day/night, difficulty, reset, and clickable HUD buttons.
+- Demonstrates transformations: translation, rotation, and scaling.
+- Demonstrates game logic and proximity/collision detection.
