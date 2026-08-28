@@ -10,7 +10,7 @@ An interactive, Bangladesh-inspired rescue simulation built with **C++**, **lega
 ![OpenGL](https://img.shields.io/badge/OpenGL-Legacy-5586A4?style=flat-square&logo=opengl&logoColor=white)
 ![FreeGLUT](https://img.shields.io/badge/Toolkit-FreeGLUT-2E8B57?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-4B5563?style=flat-square)
-![Project](https://img.shields.io/badge/Project-Individual-B45309?style=flat-square)
+![Project](https://img.shields.io/badge/Project-Group-B45309?style=flat-square)
 
 ## Gameplay Preview
 
